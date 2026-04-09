@@ -1,0 +1,60 @@
+name: obs_mobile
+description: "OBS Mobile - Professional streaming and recording studio for Android"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+  flutter_riverpod: ^2.5.1
+  get: ^4.6.6
+
+  # UI Components
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.2.1
+  flutter_colorpicker: ^1.1.0
+
+  # Camera & Media
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+
+  # Storage
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+
+  # Network & Streaming
+  dio: ^5.7.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Utils
+  uuid: ^4.5.1
+  intl: ^0.19.0
+  collection: ^1.18.0
+  equatable: ^2.0.5
+  rxdart: ^0.28.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/shaders/
+    - assets/fonts/
+    - assets/presets/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/roboto.ttf

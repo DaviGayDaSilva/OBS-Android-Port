@@ -1,0 +1,12 @@
+{
+  "scenes": [
+    {
+      "id": "default",
+      "name": "Main Scene",
+      "order": 0,
+      "elements": []
+    }
+  ],
+  "activeSceneId": "default",
+  "previewSceneId": "default"
+}
